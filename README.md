@@ -1,5 +1,5 @@
-# AI-project-
-AI project for class
+# Using AI to Enhance Strategic Financial Decision-Making in Credit Unions
+Using AI to Enhance Strategic Financial Decision-Making in Credit Unions
 
 <!-- This is the markdown template for the final project of the Building AI course, 
 created by Reaktor Innovations and University of Helsinki. 
